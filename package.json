@@ -1,0 +1,19 @@
+{
+  "name": "identity-oauth-basic",
+  "version": "1.0.0",
+  "description": "",
+  "license": "ISC",
+  "author": "",
+  "type": "commonjs",
+  "main": "index.js",
+  "scripts": {
+    "start": "npx vite"
+  },
+  "devDependencies": {
+    "@esri/calcite-components": "^3.3.3"
+  },
+  "dependencies": {
+    "@arcgis/core": "^4.34.8",
+    "@arcgis/map-components": "^4.34.9"
+  }
+}

@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
+    <meta name="viewport" content="initial-scale=1, maximum-scale=1,user-scalable=no" />
+    <title>Using SAML with JS SDK & Components</title>
+    <script src="./config.js"></script>
+  </head>
+
+  <body>
+    <calcite-shell id="shell">
+      <calcite-navigation slot="header">
+        <calcite-navigation-logo
+          id="nav-logo"
+          slot="logo"
+          heading="Access ArcGIS portal items using OAuth 2.0"
+          description="Use OAuth to log in to an ArcGIS Organization to view your items."></calcite-navigation-logo>
+        <calcite-button id="sign-in-button" slot="user">Sign in</calcite-button>
+        <calcite-navigation-user hidden id="nav-user" slot="user"> </calcite-navigation-user>
+      </calcite-navigation>
+      <calcite-panel id="item-panel">
+        <div id="item-gallery"></div>
+      </calcite-panel>
+    </calcite-shell>
+    <script type="module" src="main.js"></script>
+  </body>
+</html>
+
